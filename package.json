@@ -1,0 +1,12 @@
+{
+  "name": "order-mock-server",
+  "version": "1.0.0",
+  "description": "内部订货系统 Mock 后端服务",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
